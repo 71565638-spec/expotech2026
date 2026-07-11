@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ExpoTech 2026 | Escuela de Ingeniería de Sistemas e Informática</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- SweetAlert2 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a href="#inicio" class="brand">
+      <span class="brand-badge"><i class="fa-solid fa-microchip"></i></span>
+      <span class="brand-text">ExpoTech<em>2026</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#ponentes" class="nav-link">Ponentes</a>
+      <a href="#inscripcion" class="nav-link">Inscripción</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+
+    <button class="btn-inscribir-nav" id="ctaNav">Inscribirme</button>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><i class="fa-solid fa-satellite-dish"></i> Escuela Profesional de Ingeniería de Sistemas e Informática</p>
+      <h1>El futuro de la tecnología <span>empieza aquí.</span></h1>
+      <p class="hero-desc">
+        ExpoTech 2026 reúne a especialistas, estudiantes y empresas del sector para tres días
+        de conferencias, demos en vivo y networking. Tu acceso es gratuito, tu credencial es limitada.
+      </p>
+
+      <div class="hero-meta">
+        <div class="meta-chip"><i class="fa-regular fa-calendar"></i> 12 – 14 Nov 2026</div>
+        <div class="meta-chip"><i class="fa-solid fa-location-dot"></i> Auditorio Central</div>
+        <div class="meta-chip"><i class="fa-solid fa-signal"></i> Modalidad híbrida</div>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn-primary" id="btnInscripcionHero">
+          <i class="fa-solid fa-ticket"></i> Reservar mi cupo
+        </button>
+        <a href="#ponentes" class="btn-ghost">Ver ponentes <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="stamp-card">
+        <div class="stamp-ring"></div>
+        <div class="stamp-center">
+          <span class="stamp-num">26</span>
+          <span class="stamp-label">EDICIÓN<br>ANUAL</span>
+        </div>
+      </div>
+      <p class="stamp-caption">EXPOTECH · ACCESO GENERAL</p>
+      <div class="floating-card card-1"><i class="fa-solid fa-code"></i> Live Coding</div>
+      <div class="floating-card card-2"><i class="fa-solid fa-robot"></i> IA & Robótica</div>
+      <div class="floating-card card-3"><i class="fa-solid fa-cloud"></i> Cloud Native</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PONENTES ===================== -->
+<section class="ponentes" id="ponentes">
+  <div class="section-head">
+    <p class="eyebrow"><i class="fa-solid fa-id-badge"></i> Speakers acreditados</p>
+    <h2>Ponentes de esta edición</h2>
+    <p class="section-sub">Tres voces referentes en la industria comparten su experiencia en ExpoTech 2026.</p>
+  </div>
+
+  <div class="badges-row">
+
+    <article class="badge-card">
+      <div class="badge-perforation"></div>
+      <div class="badge-photo">
+        <img src="https://i.pravatar.cc/300?img=12" alt="Foto de la ponente Marcela Vidal">
+      </div>
+      <div class="badge-body">
+        <span class="badge-code">PONENTE // 01</span>
+        <h3>Marcela Vidal</h3>
+        <p class="badge-role">Arquitecta Cloud & DevOps</p>
+        <p class="badge-desc">Especialista en infraestructura escalable y despliegues continuos para plataformas de alto tráfico.</p>
+        <div class="badge-socials">
+          <a href="#" aria-label="LinkedIn de Marcela Vidal"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub de Marcela Vidal"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="X de Marcela Vidal"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="badge-card">
+      <div class="badge-perforation"></div>
+      <div class="badge-photo">
+        <img src="https://i.pravatar.cc/300?img=33" alt="Foto del ponente Renzo Ibáñez">
+      </div>
+      <div class="badge-body">
+        <span class="badge-code">PONENTE // 02</span>
+        <h3>Renzo Ibáñez</h3>
+        <p class="badge-role">Ingeniero de Inteligencia Artificial</p>
+        <p class="badge-desc">Investigador en modelos de aprendizaje automático aplicados a visión por computadora.</p>
+        <div class="badge-socials">
+          <a href="#" aria-label="LinkedIn de Renzo Ibáñez"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub de Renzo Ibáñez"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="X de Renzo Ibáñez"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="badge-card">
+      <div class="badge-perforation"></div>
+      <div class="badge-photo">
+        <img src="https://i.pravatar.cc/300?img=47" alt="Foto de la ponente Daniela Cotrina">
+      </div>
+      <div class="badge-body">
+        <span class="badge-code">PONENTE // 03</span>
+        <h3>Daniela Cotrina</h3>
+        <p class="badge-role">Líder de Ciberseguridad</p>
+        <p class="badge-desc">Consultora en seguridad ofensiva y defensiva para entidades financieras y gobierno.</p>
+        <div class="badge-socials">
+          <a href="#" aria-label="LinkedIn de Daniela Cotrina"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub de Daniela Cotrina"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="X de Daniela Cotrina"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== INSCRIPCIÓN ===================== -->
+<section class="inscripcion" id="inscripcion">
+  <div class="inscripcion-grid">
+    <div class="inscripcion-info">
+      <p class="eyebrow"><i class="fa-solid fa-pen-ruler"></i> Cupos limitados</p>
+      <h2>Reserva tu credencial de acceso</h2>
+      <p class="section-sub">
+        Completa el formulario y recibirás tu credencial digital para ingresar a todas las
+        conferencias, talleres y zonas de expositores.
+      </p>
+      <ul class="inscripcion-checklist">
+        <li><i class="fa-solid fa-check"></i> Acceso a las 3 jornadas del evento</li>
+        <li><i class="fa-solid fa-check"></i> Certificado digital de participación</li>
+        <li><i class="fa-solid fa-check"></i> Acceso a la zona de expositores</li>
+      </ul>
+    </div>
+
+    <form class="ticket-form" id="formInscripcion" novalidate>
+      <div class="ticket-form-notch"></div>
+
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Torres Ramírez">
+        <span class="error-msg" id="errorNombre"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+        <span class="error-msg" id="errorCorreo"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="escuela">Escuela profesional</label>
+        <select id="escuela" name="escuela">
+          <option value="">Selecciona una opción</option>
+          <option value="Ingeniería de Sistemas e Informática">Ingeniería de Sistemas e Informática</option>
+          <option value="Ingeniería Civil">Ingeniería Civil</option>
+          <option value="Ingeniería Industrial">Ingeniería Industrial</option>
+          <option value="Administración">Administración</option>
+          <option value="Derecho">Derecho</option>
+          <option value="Otra">Otra</option>
+        </select>
+        <span class="error-msg" id="errorEscuela"></span>
+      </div>
+
+      <button type="submit" class="btn-primary btn-full">
+        <i class="fa-solid fa-ticket"></i> Generar mi credencial
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer" id="contacto">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="brand-badge"><i class="fa-solid fa-microchip"></i></span>
+      <span class="brand-text">ExpoTech<em>2026</em></span>
+      <p>Organizado por la Escuela Profesional de Ingeniería de Sistemas e Informática.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <p><i class="fa-solid fa-envelope"></i> expotech2026@universidad.edu.pe</p>
+      <p><i class="fa-solid fa-phone"></i> +51 984 123 456</p>
+      <p><i class="fa-solid fa-location-dot"></i> Auditorio Central, Campus Principal</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Síguenos</h4>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 ExpoTech. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- SweetAlert2 -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
